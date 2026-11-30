@@ -1,0 +1,9 @@
+# Release ZIP
+*.zip
+
+# Internal notes
+INTERNAL_NOTES.md
+
+# Temporary files
+*.log
+*.tmp
